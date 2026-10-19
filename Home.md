@@ -1,7 +1,8 @@
-# Dinobot Desktop
+# Dinobot Desktop wiki
 
-Source-available desktop client. Free for noncommercial uses permitted by PolyForm Noncommercial 1.0.0; commercial use requires separate permission.
+Source-available client and shared UI. Start with Development, then Issues and Pull-Requests. Release documents the source-only boundary; Licensing explains noncommercial use and third-party rights.
 
-See the project contribution guide for issue and pull request rules. Never post private session exports or credentials.
+Core/TUI
+https://github.com/dinobot-labs/dinobot
 
-https://github.com/dinobot-labs/dinobot-desktop/blob/main/CONTRIBUTING.md
+These Markdown pages are the versioned source for the GitHub wiki.
